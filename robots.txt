@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aethericchemist-sudo.github.io/sitemap.xml
