@@ -18,69 +18,91 @@
 <nav><a href="index.html">Home</a><a href="buy.html">Buy</a><a href="articles.html">Articles</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="free.html">Free guides</a></nav>
 </div></header>
 <main><div class="wrap">
-<h1>Buy the books</h1>
-<p class="muted">PDF ebooks, instant download. Each book stands on its own; the bundle gets you all
-three. Your price depends on where you are.</p>
-
-<div id="loading" class="card"><p>Finding the right checkout for your country...</p></div>
-
-<div id="shop" hidden>
+<noscript><p>Enable JavaScript for local pricing and checkout, or
+<a href="pricing.html">see all prices</a> and <a href="contact.html">contact us</a>.</p></noscript>
+<div id="shop">
+<h1>Choose your 90-day plan</h1>
+<p class="shop-intro">Read a sample here. Get the full PDF in English immediately after payment.</p>
+<div class="picker" role="group" aria-label="Show a book first">
+<button type="button" data-pick="bundle">All three</button>
+<button type="button" data-pick="tmax">TMAX</button>
+<button type="button" data-pick="glow">GLOW</button>
+<button type="button" data-pick="lockin">LOCK-IN</button>
+</div>
+<div class="checkout-info">
+<span id="loading" role="status">Checking local prices…</span>
+<span class="in">Razorpay · UPI, Indian cards or netbanking</span>
+<span class="world">Gumroad · Local discounts may apply</span>
+<a class="switch-world" href="buy.html?region=world">Pay in US$</a>
+<a class="switch-in" href="buy.html?region=in">Pay in ₹</a>
+</div>
 <div class="books">
 
 <div class="card book bundle" id="book-bundle" data-product="bundle">
 <div class="covers"><img src="cover.jpg" alt="TMAX cover"><img src="cover-glow.jpg" alt="GLOW cover"><img
 src="cover-lockin.jpg" alt="LOCK-IN cover"></div>
 <div>
-<h3>All three books <span class="tag">Best value</span></h3>
-<p class="muted">TMAX + GLOW + LOCK-IN: hormones, looks and discipline. 3 PDFs.</p>
-<p class="in"><span class="price">&#8377;349</span> <span class="muted">instead of &#8377;447 for the three</span></p>
-<p class="world"><span class="price">US$22</span> <span class="muted">instead of US$27; lower in many countries</span></p>
-<button class="btn primary in" data-pay="bundle" type="button">Pay &#8377;349</button>
-<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/bundle">Buy on Gumroad</a>
+<h2>All three books <span class="tag">3 PDFs</span></h2>
+<p>Plan your training with TMAX, build a grooming routine with GLOW and protect your focus with LOCK-IN.</p>
+<p class="muted in">Save ₹98 compared with ₹447 for three singles.</p>
+<p class="muted world">US$22 for all three. Regular individual prices total US$27.</p>
+<button class="btn primary in" data-pay="bundle" type="button">Buy all three · ₹349</button>
+<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/bundle">Buy all three · US$22</a>
 </div>
 </div>
 
 <div class="card book" id="book-tmax" data-product="tmax">
 <img src="cover.jpg" alt="TMAX cover">
 <div>
-<h3>TMAX</h3>
-<p class="muted">The Complete Testosterone Optimization Bible. 87-page PDF, 37 PubMed-checked studies.</p>
-<p class="in"><span class="price">&#8377;149</span></p>
-<p class="world"><span class="price">US$9</span> <span class="muted">lower in many countries</span></p>
-<button class="btn primary in" data-pay="tmax" type="button">Pay &#8377;149</button>
-<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/tmax">Buy on Gumroad</a>
+<h2>TMAX</h2>
+<p>Understand testosterone and plan your week with a 7-day meal plan, a 4-day gym routine and a 10-day sleep reset.</p>
+<p class="muted">87 pages · 37 studies</p>
+<details><summary>Read a TMAX sample</summary>
+<h3>Chapter 5 · Your sleep diary</h3>
+<p>Before bed, put a notebook where you’ll see it in the morning. Record when you went to bed, roughly when you fell asleep, any wake-ups and your final wake time.</p>
+<p>Rate how rested you feel from 1 to 10. After ten days, compare your best and worst mornings. What changed the night before?</p>
+</details>
+<button class="btn primary in" data-pay="tmax" type="button">Buy TMAX · ₹149</button>
+<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/tmax">Buy TMAX · US$9</a>
 </div>
 </div>
 
 <div class="card book" id="book-glow" data-product="glow">
 <img src="cover-glow.jpg" alt="GLOW cover">
 <div>
-<h3>GLOW</h3>
-<p class="muted">The Evidence-Based Glow-Up for Men. 78-page PDF, 46 PubMed-checked studies.</p>
-<p class="in"><span class="price">&#8377;149</span></p>
-<p class="world"><span class="price">US$9</span> <span class="muted">lower in many countries</span></p>
-<button class="btn primary in" data-pay="glow" type="button">Pay &#8377;149</button>
-<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/glow">Buy on Gumroad</a>
+<h2>GLOW</h2>
+<p>Build a three-step skincare routine, compare hair loss options and check how your clothes fit before you spend more.</p>
+<p class="muted">78 pages · 46 studies</p>
+<details><summary>Read a GLOW sample</summary>
+<h3>Chapter 8 · The shirt fit check</h3>
+<p>Try on your favourite shirt. The shoulder seam should sit at the edge of your shoulder. Button it up and look for pulling across the buttons or extra fabric at your waist.</p>
+<p>When you shop, fit the shoulders first. A tailor can take in the sides or shorten the sleeves more easily.</p>
+</details>
+<button class="btn primary in" data-pay="glow" type="button">Buy GLOW · ₹149</button>
+<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/glow">Buy GLOW · US$9</a>
 </div>
 </div>
 
 <div class="card book" id="book-lockin" data-product="lockin">
 <img src="cover-lockin.jpg" alt="LOCK-IN cover">
 <div>
-<h3>LOCK-IN</h3>
-<p class="muted">The Evidence-Based Discipline Playbook for Men. 63-page PDF, 32 PubMed-checked studies.</p>
-<p class="in"><span class="price">&#8377;149</span></p>
-<p class="world"><span class="price">US$9</span> <span class="muted">lower in many countries</span></p>
-<button class="btn primary in" data-pay="lockin" type="button">Pay &#8377;149</button>
-<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/lockin">Buy on Gumroad</a>
+<h2>LOCK-IN</h2>
+<p>Set up your phone in 30 minutes, schedule your first distraction-free work block and make a plan for the days you put things off.</p>
+<p class="muted">63 pages · 32 studies</p>
+<details><summary>Read a LOCK-IN sample</summary>
+<h3>Chapter 3 · Reset your home screen</h3>
+<p>Leave only tools on your first screen. Start with calls, messages, maps, calendar, camera, notes and a timer.</p>
+<p>Move your two biggest time sinks to a folder on the last screen. Log out of each one so opening it becomes a deliberate choice.</p>
+</details>
+<button class="btn primary in" data-pay="lockin" type="button">Buy LOCK-IN · ₹149</button>
+<a class="btn primary world" href="https://aetherchemist.gumroad.com/l/lockin">Buy LOCK-IN · US$9</a>
 </div>
 </div>
 
 </div>
-<p id="msg" class="muted" role="status"></p>
-<p class="muted in">UPI, Indian cards or netbanking. Not in India?
-<a href="buy.html?region=world">See prices in US dollars</a>; foreign cards are declined here.</p>
-<p class="muted world">In India? <a href="buy.html?region=in">Pay in rupees with UPI</a>.</p>
+<p id="msg" role="status"></p>
+<p class="muted">Samples are adapted from the books. Want a full chapter first?
+<a href="free.html">Get a free guide by email</a>.</p>
 </div>
 
 <div id="done" class="card" hidden>
@@ -103,11 +125,23 @@ payment ID (in your Razorpay receipt email).</p>
   var ON_GUMROAD = { tmax: true, glow: true, lockin: true, bundle: true };
   var $ = function (id) { return document.getElementById(id); };
   var each = function (sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); };
-  function say(text) { $("msg").textContent = text; }
+  function say(text) {
+    $("msg").textContent = text;
+    if (text && $("msg").getBoundingClientRect().bottom > window.innerHeight) {
+      $("msg").scrollIntoView({ block: "nearest" });
+    }
+  }
+  var resolved = false;
   function show(region) {
+    resolved = true;
     $("loading").hidden = true;
     document.body.classList.remove("region-in", "region-world");
-    if (region === "done") { $("shop").hidden = true; $("done").hidden = false; return; }
+    if (region === "done") {
+      $("shop").hidden = true;
+      $("done").hidden = false;
+      $("done").scrollIntoView();
+      return;
+    }
     document.body.classList.add("region-" + region);
     $("shop").hidden = false;
   }
@@ -115,18 +149,27 @@ payment ID (in your Razorpay receipt email).</p>
   // Link source (?src=bio, ?src=dm ...) so the weekly report shows which link sells.
   var params = new URLSearchParams(location.search);
   var SRC = (params.get("src") || "direct").toLowerCase();
-  if (!/^[a-z0-9_-]{1,24}$/.test(SRC)) { SRC = "direct"; }
+  if (!/^[a-z0-9_-]{1,24}$/.test(SRC) || Object.prototype.hasOwnProperty.call(Object.prototype, SRC)) {
+    SRC = "direct";
+  }
   // ?book=glow (from a post or DM) puts that book first.
   var BOOK = (params.get("book") || "").toLowerCase();
   if (!PRODUCTS.test(BOOK)) { BOOK = ""; }
-  try {
-    fetch(API + "/hit", { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ src: SRC }), keepalive: true }).catch(function () {});
-  } catch (e) { /* counting must never block the page */ }
+  function count(path, provider) {
+    try {
+      fetch(API + path, { method: "POST", headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({ src: SRC, provider: provider }), keepalive: true }).catch(function () {});
+    } catch (e) { /* counting must never block the page or checkout */ }
+  }
+  count("/hit");
+  var channels = { bio: "instagram", dm: "instagram", reel: "instagram", th: "threads",
+    yt: "youtube", tg: "telegram", pin: "pinterest", web: "website", guide: "guide", email: "email" };
+  var source = Object.prototype.hasOwnProperty.call(channels, SRC) ? channels[SRC] : SRC;
   each("a[href*='gumroad.com']", function (a) {
     var card = a.closest("[data-product]");
-    a.href += (a.href.indexOf("?") < 0 ? "?" : "&") + "utm_source=instagram&utm_medium=" +
-      encodeURIComponent(SRC) + "&utm_campaign=" + (card ? card.getAttribute("data-product") : "shop");
+    a.href += (a.href.indexOf("?") < 0 ? "?" : "&") + "wanted=true&utm_source=" + encodeURIComponent(source) +
+      "&utm_medium=" + encodeURIComponent(SRC) + "&utm_campaign=" + card.getAttribute("data-product");
+    a.addEventListener("click", function () { count("/checkout-click", "gumroad"); });
   });
   each("[data-product]", function (card) {
     if (ON_GUMROAD[card.getAttribute("data-product")]) { return; }
@@ -140,24 +183,45 @@ payment ID (in your Razorpay receipt email).</p>
       m.textContent = "on Gumroad soon";
     });
   });
-  each("a[href^='buy.html?region=']", function (a) {
-    a.href += "&src=" + encodeURIComponent(SRC) + (BOOK ? "&book=" + BOOK : "");
-  });
-  if (BOOK) {
-    var picked = $("book-" + BOOK);
+  function pick(book) {
+    var picked = $("book-" + book);
     picked.parentNode.insertBefore(picked, picked.parentNode.firstChild);
+    each(".book.pick", function (el) { el.classList.remove("pick"); });
     picked.classList.add("pick");
+    each("[data-pick]", function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-pick") === book));
+    });
+    each(".checkout-info a", function (a) {
+      var url = new URL(a.href);
+      url.searchParams.set("src", SRC);
+      url.searchParams.set("book", book);
+      a.href = url.href;
+    });
   }
+  pick(BOOK || "bundle");
+  each("[data-pick]", function (b) {
+    b.addEventListener("click", function () {
+      pick(b.getAttribute("data-pick"));
+    });
+  });
+  each(".checkout-info a", function (a) {
+    a.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) { return; }
+      e.preventDefault();
+      show(new URL(a.href).searchParams.get("region"));
+    });
+  });
 
   var forced = params.get("region");
   if (forced === "in") { show("in"); }
   else if (forced === "world") { show("world"); }
   else {
-    var timer = setTimeout(function () { show("world"); }, 5000);
+    function detected(region) { if (!resolved) { show(region); } }
+    var timer = setTimeout(function () { detected("world"); }, 2500);
     fetch(API + "/country").then(function (r) { return r.json(); }).then(function (d) {
       clearTimeout(timer);
-      show(d.country === "IN" ? "in" : "world");
-    }).catch(function () { clearTimeout(timer); show("world"); });
+      detected(d.country === "IN" ? "in" : "world");
+    }).catch(function () { clearTimeout(timer); detected("world"); });
   }
 
   function loadCheckout() {
@@ -196,6 +260,8 @@ payment ID (in your Razorpay receipt email).</p>
 
   function pay(product) {
     lock(true);
+    count("/checkout-click", "razorpay");
+    document.querySelector('[data-pay="' + product + '"]').after($("msg"));
     say("Opening secure checkout...");
     Promise.all([loadCheckout(), post("/order", { product: product })]).then(function (res) {
       var order = res[1];
