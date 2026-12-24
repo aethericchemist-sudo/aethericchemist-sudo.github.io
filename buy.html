@@ -5,8 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buy the books | Aethericchemist</title>
 <meta name="description"
- content="Research-referenced ebooks for men by Aethericchemist: TMAX (testosterone),
- GLOW (looks) and LOCK-IN (discipline).">
+ content="Read samples of three 90-day plans for men. Buy a PDF for ₹149 in India or US$9 before local discounts. All three cost ₹349 or US$22.">
+<link rel="canonical" href="https://aethericchemist-sudo.github.io/buy.html">
+<meta property="og:title" content="Buy the books">
+<meta property="og:description" content="Read samples of three 90-day plans for men. Buy a PDF for ₹149 in India or US$9 before local discounts. All three cost ₹349 or US$22.">
+<meta property="og:url" content="https://aethericchemist-sudo.github.io/buy.html">
+<meta property="og:image" content="https://aethericchemist-sudo.github.io/avatar.png">
 <link rel="icon" href="avatar.png">
 <link rel="stylesheet" href="style.css">
 <meta name="google-site-verification" content="G-MbDco5_LRLFLsQJuIusvJDN2Ii_WsdiONhQaMQ0HQ" />
@@ -15,7 +19,7 @@
 <body>
 <header><div class="wrap">
 <a class="brand" href="index.html"><img src="avatar.png" alt="">AETHERICCHEMIST</a>
-<nav><a href="index.html">Home</a><a href="buy.html">Buy</a><a href="articles.html">Articles</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="free.html">Free guides</a></nav>
+<nav><a href="./">Home</a><a href="buy.html?src=web">Buy</a><a href="articles.html">Articles</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="free.html">Free guides</a><a href="tools.html">Tools</a></nav>
 </div></header>
 <main><div class="wrap">
 <noscript><p>Enable JavaScript for local pricing and checkout, or
@@ -164,7 +168,8 @@ payment ID (in your Razorpay receipt email).</p>
   count("/hit");
   var channels = { bio: "instagram", dm: "instagram", reel: "instagram", th: "threads",
     yt: "youtube", tg: "telegram", pin: "pinterest", web: "website", guide: "guide", email: "email" };
-  var source = Object.prototype.hasOwnProperty.call(channels, SRC) ? channels[SRC] : SRC;
+  var channel = SRC.split("_")[0];
+  var source = Object.prototype.hasOwnProperty.call(channels, channel) ? channels[channel] : SRC;
   each("a[href*='gumroad.com']", function (a) {
     var card = a.closest("[data-product]");
     a.href += (a.href.indexOf("?") < 0 ? "?" : "&") + "wanted=true&utm_source=" + encodeURIComponent(source) +
